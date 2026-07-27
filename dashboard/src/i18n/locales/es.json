@@ -1,0 +1,608 @@
+{
+  "common": {
+    "appName": "OpenWA",
+    "appSubtitle": "API de WhatsApp",
+    "loading": "Cargando...",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "close": "Cerrar",
+    "showApiKey": "Mostrar clave de API",
+    "hideApiKey": "Ocultar clave de API",
+    "submit": "Enviar",
+    "confirm": "Confirmar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "actions": "Acciones",
+    "status": "Estado",
+    "name": "Nombre",
+    "role": "Rol",
+    "type": "Tipo",
+    "url": "URL",
+    "port": "Puerto",
+    "host": "Host",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "enabled": "Habilitado",
+    "disabled": "Deshabilitado",
+    "connected": "Conectado",
+    "disconnected": "Desconectado",
+    "never": "Nunca",
+    "justNow": "Justo ahora",
+    "minAgo": "hace {{count}} min",
+    "hoursAgo": "hace {{count}} horas",
+    "optional": "opcional",
+    "language": "Idioma",
+    "english": "English",
+    "hebrew": "עברית",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "expand": "Expandir",
+    "collapse": "Contraer",
+    "logout": "Cerrar sesión",
+    "refresh": "Actualizar",
+    "errorGeneric": "Ocurrió un error",
+    "unknownError": "Error desconocido"
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema",
+    "label": "Tema: {{value}}"
+  },
+  "nav": {
+    "dashboard": "Panel",
+    "sessions": "Sesiones",
+    "chats": "Chats",
+    "webhooks": "Webhooks",
+    "templates": "Plantillas",
+    "apiKeys": "Claves de API",
+    "messageTester": "Probador de Mensajes",
+    "infrastructure": "Infraestructura",
+    "plugins": "Complementos",
+    "logs": "Registros"
+  },
+  "chats": {
+    "subtitle": "Envía y responde mensajes de WhatsApp en tiempo real",
+    "noSessionsTitle": "No hay sesiones conectadas",
+    "noSessionsDesc": "Primero conecta una sesión de WhatsApp desde el menú de <1>Sesiones</1> para usar la función de chat.",
+    "sessionLabel": "Sesión de WhatsApp",
+    "noPhone": "Sin teléfono",
+    "searchPlaceholder": "Buscar chats...",
+    "loadingChats": "Cargando chats...",
+    "empty": "Sin chats",
+    "noMessageYet": "Aún no hay mensajes",
+    "loadingMessages": "Cargando mensajes...",
+    "noMessagesInChat": "Aún no hay mensajes. ¡Envía el primero para comenzar!",
+    "downloadDocument": "Descargar documento",
+    "actions": {
+      "reply": "Responder",
+      "react": "Reaccionar",
+      "delete": "Eliminar mensaje"
+    },
+    "replyingTo": "Respondiendo a {{name}}",
+    "you": "Tú",
+    "youPrefix": "Tú: ",
+    "yesterday": "Ayer",
+    "attachTitle": "Enviar archivo / imagen",
+    "emojiTitle": "Elegir emoji",
+    "captionPlaceholder": "Agregar un pie de foto...",
+    "messagePlaceholder": "Escribe un mensaje...",
+    "noPermission": "No tienes permiso para enviar mensajes",
+    "send": "Enviar",
+    "placeholderTitle": "Comienza a chatear",
+    "placeholderDesc": "Selecciona un chat activo en la barra lateral izquierda para leer y enviar mensajes de WhatsApp.",
+    "deleteConfirm": "¿Eliminar este mensaje para todos?",
+    "messageDeleted": "🚫 Este mensaje fue eliminado",
+    "errors": {
+      "loadSessions": "No se pudieron cargar las sesiones",
+      "loadChats": "No se pudieron cargar los chats",
+      "loadMessages": "No se pudieron cargar los mensajes",
+      "markRead": "No se pudo marcar el chat como leído",
+      "send": "No se pudo enviar el mensaje",
+      "react": "No se pudo reaccionar al mensaje",
+      "delete": "No se pudo eliminar el mensaje"
+    }
+  },
+  "errorBoundary": {
+    "title": "Algo salió mal",
+    "description": "El panel encontró un error inesperado.",
+    "reload": "Recargar Panel"
+  },
+  "login": {
+    "apiKey": "Clave de API",
+    "apiKeyPlaceholder": "Ingresa tu clave de API",
+    "apiKeyRequired": "La clave de API es obligatoria",
+    "connect": "Conectar",
+    "connecting": "Conectando...",
+    "invalidKey": "Clave de API inválida",
+    "connectionError": "No se pudo conectar al servidor. Inténtalo de nuevo.",
+    "help": "¿Necesitas ayuda?",
+    "viewDocs": "Ver Documentación",
+    "footer": "Hecho con ❤️ por Yudhi Armyndharis y la Comunidad OpenWA",
+    "version": "v{{version}} · {{date}}"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "Resumen de tus sesiones de WhatsApp y actividad",
+    "stats": {
+      "activeSessions": "Sesiones Activas",
+      "messagesToday": "Mensajes Hoy",
+      "webhooksConfigured": "Webhooks Configurados",
+      "apiCalls": "Llamadas a la API (24h)"
+    },
+    "sessionsOverview": "Resumen de Sesiones",
+    "showingSessions": "Mostrando {{shown}} de {{total}} sesiones",
+    "columns": {
+      "sessionId": "ID de Sesión",
+      "phone": "Número de Teléfono",
+      "status": "Estado",
+      "lastActive": "Última Actividad",
+      "actions": "Acciones"
+    },
+    "noSessions": "No se encontraron sesiones. Crea una para comenzar.",
+    "view": "Ver",
+    "disconnect": "Desconectar",
+    "errorPrefix": "Error: {{message}}",
+    "loadError": "No se pudieron cargar los datos"
+  },
+  "sessionStatus": {
+    "created": "Nueva",
+    "idle": "Inactiva",
+    "initializing": "Iniciando...",
+    "connecting": "Conectando...",
+    "qr_ready": "Escanear QR",
+    "ready": "Conectada",
+    "disconnected": "Desconectada"
+  },
+  "sessions": {
+    "title": "Sesiones",
+    "subtitle": "Administra tus sesiones de WhatsApp y conexiones por código QR",
+    "newSession": "Nueva Sesión",
+    "searchPlaceholder": "Buscar sesiones...",
+    "filter": {
+      "all": "Todos los Estados",
+      "active": "Activa (Conectada)",
+      "inactive": "Inactiva",
+      "connecting": "Conectando"
+    },
+    "empty": {
+      "title": "No se encontraron sesiones",
+      "description": "Crea una nueva sesión para comenzar"
+    },
+    "create": {
+      "title": "Crear Nueva Sesión",
+      "label": "Nombre de la Sesión",
+      "placeholder": "ej., marketing-bot",
+      "hint": "Usa solo letras minúsculas, números y guiones. Ejemplo: <code>customer-support</code>, <code>bot-1</code>",
+      "invalidChars": "Caracteres inválidos. Solo se permiten letras minúsculas, números y guiones.",
+      "tooLong": "El nombre debe tener 50 caracteres o menos ({{length}}/50).",
+      "duplicate": "Ya existe una sesión con este nombre.",
+      "successTitle": "Sesión Creada",
+      "successDesc": "Sesión \"{{name}}\" creada correctamente",
+      "errorTitle": "Error al Crear",
+      "errorDefault": "No se pudo crear la sesión"
+    },
+    "delete": {
+      "title": "Confirmar Eliminación",
+      "message": "¿Estás seguro de que deseas eliminar la sesión <strong>\"{{name}}\"</strong>?",
+      "warning": "Esta acción no se puede deshacer.",
+      "successTitle": "Sesión Eliminada",
+      "successDescNamed": "Sesión \"{{name}}\" eliminada",
+      "successDescGeneric": "Sesión eliminada",
+      "errorTitle": "Error al Eliminar",
+      "errorDefault": "No se pudo eliminar la sesión"
+    },
+    "qr": {
+      "title": "Escanear Código QR",
+      "step1": "<strong>1.</strong> Abre WhatsApp en tu teléfono",
+      "step2": "<strong>2.</strong> Toca <strong>Menú</strong> → <strong>Dispositivos Vinculados</strong>",
+      "step3": "<strong>3.</strong> Toca <strong>Vincular un Dispositivo</strong> y escanea este QR",
+      "autoRefresh": "El código QR se actualiza automáticamente cada 5 segundos",
+      "generating": "Generando código QR...",
+      "unavailable": "El código QR aún no está disponible. Inténtalo de nuevo en un momento.",
+      "preparing": "Preparando código QR...",
+      "showQr": "Mostrar QR",
+      "loading": "Cargando...",
+      "scanToConnect": "Escanea el código QR para conectar"
+    },
+    "details": {
+      "title": "Detalles de la Sesión",
+      "name": "Nombre",
+      "status": "Estado",
+      "sessionId": "ID de Sesión",
+      "phone": "Número de Teléfono",
+      "phoneNone": "No conectado",
+      "created": "Creada",
+      "lastActive": "Última Actividad"
+    },
+    "actions": {
+      "view": "Ver",
+      "start": "Iniciar",
+      "stop": "Detener",
+      "reconnect": "Reconectar",
+      "delete": "Eliminar"
+    },
+    "toasts": {
+      "readyTitle": "Sesión Lista",
+      "readyDesc": "La sesión de WhatsApp ahora está conectada",
+      "disconnectedTitle": "Sesión Desconectada",
+      "disconnectedDesc": "La sesión de WhatsApp se desconectó",
+      "failedTitle": "Sesión Fallida",
+      "failedDesc": "La sesión de WhatsApp no pudo iniciarse. Abre la sesión para ver el motivo."
+    },
+    "card": {
+      "phone": "Teléfono",
+      "sessionId": "ID de Sesión",
+      "lastActive": "Última Actividad",
+      "error": "Error"
+    }
+  },
+  "webhooks": {
+    "title": "Webhooks",
+    "subtitle": "Configura callbacks HTTP para notificaciones de eventos en tiempo real",
+    "addWebhook": "Agregar Webhook",
+    "createTitle": "Crear Webhook",
+    "editTitle": "Editar Webhook",
+    "deleteTitle": "Eliminar Webhook",
+    "deleteConfirm": "¿Estás seguro de que deseas eliminar este webhook?",
+    "selectSession": "Selecciona una sesión...",
+    "session": "Sesión",
+    "events": "Eventos",
+    "available": "Eventos Disponibles",
+    "saveChanges": "Guardar Cambios",
+    "columns": {
+      "url": "URL",
+      "events": "Eventos",
+      "session": "Sesión",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "empty": {
+      "title": "No hay webhooks configurados",
+      "description": "Agrega un webhook para recibir notificaciones de eventos en tiempo real"
+    },
+    "toasts": {
+      "created": "Webhook creado correctamente",
+      "createFailed": "No se pudo crear el webhook: {{message}}",
+      "deleted": "Webhook eliminado correctamente",
+      "deleteFailed": "No se pudo eliminar el webhook: {{message}}",
+      "updated": "Webhook actualizado correctamente",
+      "updateFailed": "No se pudo actualizar el webhook: {{message}}",
+      "testOk": "¡Prueba de webhook exitosa! Estado: {{status}}",
+      "testFailed": "La prueba de webhook falló: {{message}}",
+      "testError": "No se pudo probar el webhook: {{message}}"
+    },
+    "actions": {
+      "test": "Probar",
+      "edit": "Editar",
+      "delete": "Eliminar"
+    },
+    "eventDescriptions": {
+      "message.received": "Cuando se recibe un mensaje",
+      "message.sent": "Cuando se envía un mensaje",
+      "session.connected": "Cuando una sesión se conecta",
+      "session.disconnected": "Cuando una sesión se desconecta",
+      "session.qr": "Cuando se genera un código QR",
+      "all": "Todos los eventos"
+    }
+  },
+  "templates": {
+    "title": "Plantillas",
+    "subtitle": "Crea plantillas de mensajes reutilizables para cada sesión de WhatsApp",
+    "createTitle": "Crear Plantilla",
+    "editTitle": "Editar Plantilla",
+    "newTemplate": "Nueva Plantilla",
+    "createTemplate": "Crear Plantilla",
+    "saveChanges": "Guardar Cambios",
+    "viewOnly": "Solo Lectura",
+    "noSessions": "Sin sesiones",
+    "sessionHint": "Guardada en {{name}}",
+    "namePlaceholder": "ej., confirmacion-pedido",
+    "header": "Encabezado",
+    "headerPlaceholder": "Línea de introducción opcional",
+    "body": "Cuerpo",
+    "bodyPlaceholder": "Hola {{customer}}, tu pedido {{orderId}} está listo.",
+    "footer": "Pie de página",
+    "footerPlaceholder": "Línea de cierre opcional",
+    "previewTitle": "Vista Previa",
+    "previewValuePlaceholder": "Valor de ejemplo",
+    "previewEmpty": "Comienza a escribir una plantilla para verla aquí.",
+    "noPlaceholders": "Usa marcadores {{name}} para probar las sustituciones.",
+    "savedTitle": "Plantillas Guardadas",
+    "count": "{{count}} en total",
+    "deleteTitle": "Eliminar Plantilla",
+    "deleteConfirm": "¿Eliminar la plantilla \"{{name}}\"? Esta acción no se puede deshacer.",
+    "actions": {
+      "copyName": "Copiar nombre de la plantilla"
+    },
+    "empty": {
+      "title": "No hay plantillas guardadas",
+      "description": "Crea una plantilla reutilizable para agilizar respuestas y notificaciones comunes.",
+      "noSessionsTitle": "No hay sesiones disponibles",
+      "noSessionsDesc": "Crea una sesión de WhatsApp antes de agregar plantillas."
+    },
+    "toasts": {
+      "created": "Plantilla creada correctamente",
+      "createFailed": "No se pudo crear la plantilla: {{message}}",
+      "updated": "Plantilla actualizada correctamente",
+      "updateFailed": "No se pudo actualizar la plantilla: {{message}}",
+      "deleted": "Plantilla eliminada correctamente",
+      "deleteFailed": "No se pudo eliminar la plantilla: {{message}}",
+      "copied": "Nombre de la plantilla copiado"
+    }
+  },
+  "apiKeys": {
+    "title": "Claves de API",
+    "subtitle": "Administra claves de API para autenticación y control de acceso",
+    "createBtn": "Crear Clave de API",
+    "modalTitle": "Crear Clave de API",
+    "createdTitle": "Clave de API Creada",
+    "createdHint": "Copia esta clave ahora. No podrás verla de nuevo.",
+    "namePlaceholder": "ej., Clave de Producción",
+    "rolesTitle": "Referencia de Roles",
+    "roles": {
+      "admin": "Administrador",
+      "operator": "Operador",
+      "viewer": "Lector"
+    },
+    "roleDescriptions": {
+      "admin": "Acceso completo a todos los recursos",
+      "operator": "Gestión de sesiones y mensajes",
+      "viewer": "Acceso de solo lectura"
+    },
+    "columns": {
+      "name": "Nombre",
+      "key": "Clave",
+      "role": "Rol",
+      "status": "Estado",
+      "lastUsed": "Último Uso",
+      "actions": "Acciones"
+    },
+    "statuses": {
+      "active": "Activa",
+      "revoked": "Revocada"
+    },
+    "empty": {
+      "title": "No se han creado claves de API",
+      "description": "Crea una clave de API para autenticar tus solicitudes"
+    },
+    "confirm": {
+      "deleteTitle": "Eliminar Clave de API",
+      "revokeTitle": "Revocar Clave de API",
+      "deleteMessage": "¿Estás seguro de que deseas eliminar permanentemente <strong>{{name}}</strong>? Esta acción no se puede deshacer.",
+      "revokeMessage": "¿Estás seguro de que deseas revocar <strong>{{name}}</strong>? Dejará de funcionar.",
+      "delete": "Eliminar",
+      "revoke": "Revocar"
+    },
+    "actions": {
+      "copy": "Copiar",
+      "revoke": "Revocar",
+      "delete": "Eliminar"
+    }
+  },
+  "logs": {
+    "title": "Registros de Auditoría",
+    "subtitle": "Rastrea y revisa todas las acciones de la API y eventos del sistema",
+    "exportCsv": "Exportar CSV",
+    "searchPlaceholder": "Buscar registros...",
+    "severity": {
+      "all": "Todas las Severidades",
+      "info": "Información",
+      "warn": "Advertencia",
+      "error": "Error"
+    },
+    "columns": {
+      "timestamp": "Fecha y Hora",
+      "action": "Acción",
+      "session": "Sesión",
+      "apiKey": "Clave de API",
+      "ip": "Dirección IP",
+      "severity": "Severidad"
+    },
+    "empty": {
+      "title": "No se encontraron registros",
+      "description": "Los registros de auditoría aparecerán aquí a medida que se realicen acciones"
+    }
+  },
+  "messageTester": {
+    "title": "Probador de Mensajes",
+    "subtitle": "Envía mensajes de prueba a través de la API",
+    "compose": "Enviar Mensaje de Prueba",
+    "responseTitle": "Respuesta de la API",
+    "session": "Sesión",
+    "noReadySessions": "No hay sesiones listas",
+    "sessionOptionPhoneNone": "Sin teléfono",
+    "recipientType": "Tipo de Destinatario",
+    "personal": "Personal",
+    "group": "Grupo",
+    "selectGroup": "Seleccionar Grupo",
+    "recipientPhone": "Número de Teléfono del Destinatario",
+    "loadingGroups": "Cargando grupos...",
+    "noGroupsFound": "No se encontraron grupos",
+    "selectGroupHint": "Selecciona un grupo de tu WhatsApp",
+    "phoneHint": "Usa el formato internacional sin espacios",
+    "messageType": "Tipo de Mensaje",
+    "types": {
+      "text": "Texto",
+      "image": "Imagen",
+      "video": "Video",
+      "audio": "Audio",
+      "document": "Documento"
+    },
+    "messageContent": "Contenido del Mensaje",
+    "messagePlaceholder": "Escribe tu mensaje aquí...",
+    "mediaUrl": "URL del Multimedia",
+    "caption": "Pie de Foto",
+    "filename": "Nombre del Archivo",
+    "captionPlaceholder": "Ingresa un pie de foto...",
+    "filenamePlaceholder": "documento.pdf",
+    "send": "Enviar Mensaje",
+    "sending": "Enviando...",
+    "viewOnly": "Solo Lectura",
+    "responseEmpty": "Envía un mensaje para ver la respuesta de la API",
+    "successLabel": "200 OK - Éxito",
+    "failedLabel": "400 - Fallido",
+    "response": {
+      "timestamp": "Fecha y Hora",
+      "messageId": "ID del Mensaje",
+      "error": "Error"
+    },
+    "sendFailed": "No se pudo enviar el mensaje",
+    "notOnWhatsApp": "Este número no está registrado en WhatsApp"
+  },
+  "infrastructure": {
+    "title": "Infraestructura",
+    "subtitle": "Configura el servidor, base de datos, caché, almacenamiento y ajustes del motor",
+    "saveConfig": "Guardar Configuración",
+    "saving": "Guardando...",
+    "server": {
+      "title": "Configuración del Servidor",
+      "production": "Producción",
+      "development": "Desarrollo",
+      "environment": "Entorno",
+      "domain": "Dominio",
+      "apiPort": "Puerto de la API",
+      "dashboardPort": "Puerto del Panel",
+      "corsOrigins": "Orígenes CORS",
+      "corsPlaceholder": "* o lista de orígenes separados por comas",
+      "publicApiUrl": "URL Pública de la API (opcional)",
+      "publicDashboardUrl": "URL Pública del Panel (opcional)"
+    },
+    "webhook": {
+      "title": "Webhook y Límite de Solicitudes",
+      "settings": "Configuración de Webhook",
+      "timeout": "Tiempo de Espera (ms)",
+      "maxRetries": "Máximo de Reintentos",
+      "retryDelay": "Retraso entre Reintentos (ms)",
+      "rateLimit": "Límite de Solicitudes",
+      "window": "Ventana de Tiempo (segundos)",
+      "maxReq": "Máximo de Solicitudes por Ventana"
+    },
+    "database": {
+      "title": "Configuración de Base de Datos",
+      "sqlite": "SQLite",
+      "sqliteDesc": "Base de datos local basada en archivos",
+      "postgres": "PostgreSQL",
+      "postgresDesc": "Base de datos lista para producción",
+      "useBuiltIn": "Usar Contenedor PostgreSQL Integrado",
+      "builtInDesc": "OpenWA administrará un contenedor de PostgreSQL por ti",
+      "dbName": "Nombre de la Base de Datos",
+      "poolSize": "Tamaño del Pool",
+      "ssl": "Conexión SSL",
+      "sslDesc": "Habilita TLS/SSL para conexiones seguras a la base de datos",
+      "sslRejectUnauthorized": "Verificar Certificado SSL",
+      "sslRejectUnauthorizedDesc": "Rechaza certificados autofirmados o inválidos. Desactívalo para PostgreSQL administrado con certificados autofirmados (Supabase, Heroku, Render, Railway).",
+      "migrationsTitle": "Migraciones de Base de Datos",
+      "migrationsStatus": "El esquema se sincroniza automáticamente con TypeORM",
+      "migrationsHint": "Las migraciones se gestionan automáticamente. Usa la CLI para migraciones manuales."
+    },
+    "redis": {
+      "title": "Redis",
+      "enable": "Habilitar Redis",
+      "enableDesc": "Requerido para caché, almacenamiento de sesiones y colas de BullMQ",
+      "useBuiltIn": "Usar Contenedor Redis Integrado",
+      "builtInDesc": "OpenWA administrará un contenedor de Redis por ti",
+      "queueTitle": "Habilitar Sistema de Colas BullMQ",
+      "queueDesc": "Usa colas de mensajes para una entrega confiable de mensajes y webhooks",
+      "statsTitle": "Estadísticas de Colas",
+      "messageQueue": "Cola de Mensajes",
+      "webhookQueue": "Cola de Webhooks",
+      "pending": "Pendientes",
+      "completed": "Completados",
+      "failed": "Fallidos",
+      "clearFailed": "Limpiar Trabajos Fallidos",
+      "viewBullMq": "Ver Panel de Bull MQ",
+      "disabledTitle": "Redis está Deshabilitado",
+      "disabledDesc": "Habilita Redis para caché, almacenamiento de sesiones y colas de mensajes BullMQ.",
+      "passwordOptional": "(opcional)"
+    },
+    "storage": {
+      "title": "Configuración de Almacenamiento",
+      "local": "Sistema de Archivos Local",
+      "localDesc": "Almacena archivos multimedia localmente",
+      "s3": "Amazon S3",
+      "s3Desc": "Almacenamiento en la nube (compatible con S3)",
+      "useBuiltIn": "Usar Contenedor MinIO Integrado",
+      "builtInDesc": "OpenWA administrará un contenedor de MinIO (compatible con S3) por ti",
+      "storagePath": "Ruta de Almacenamiento",
+      "bucket": "Nombre del Bucket",
+      "region": "Región",
+      "accessKey": "Clave de Acceso",
+      "secretKey": "Clave Secreta",
+      "endpoint": "Endpoint Personalizado (opcional)",
+      "endpointHint": "Para MinIO u otros servicios compatibles con S3"
+    },
+    "statusLabels": {
+      "connected": "Conectado",
+      "disconnected": "Desconectado",
+      "disabled": "Deshabilitado"
+    },
+    "restart": {
+      "idleTitle": "⚙️ Configuración Guardada",
+      "restartingTitle": "🔄 Reiniciando Servidor...",
+      "waitingTitle": "⏳ Por Favor Espera...",
+      "successTitle": "✅ Servidor Listo",
+      "errorTitle": "❌ Error al Reiniciar",
+      "idleDesc": "La configuración se ha guardado en <code>.env.generated</code>.<br/>Se requiere reiniciar el servidor para aplicar los cambios.",
+      "later": "Reiniciar Después",
+      "now": "Reiniciar Ahora",
+      "restartingMsg": "Reiniciando servidor... {{count}}s",
+      "checking": "Verificando estado del servidor...",
+      "dontClose": "Por favor no cierres esta ventana",
+      "successMsg": "¡El servidor está de vuelta en línea! La página se recargará automáticamente.",
+      "errorMsg": "El servidor no respondió después de 30 segundos. Revisa los logs de Docker y reinicia manualmente.",
+      "reload": "Recargar Página"
+    },
+    "toasts": {
+      "saveFailed": "Error al Guardar"
+    }
+  },
+  "plugins": {
+    "title": "Complementos",
+    "subtitle": "Administra motores, backends de almacenamiento y extensiones",
+    "refresh": "Actualizar",
+    "engineCard": "Motor de WhatsApp Activo",
+    "running": "En Ejecución",
+    "supportedFeatures": "Funciones Compatibles:",
+    "builtIn": "Integrado",
+    "noDescription": "No hay descripción disponible",
+    "required": "Requerido",
+    "active": "Activo",
+    "activate": "Activar",
+    "enable": "Habilitar",
+    "disable": "Deshabilitar",
+    "healthCheck": "Verificación de Estado",
+    "configure": "Configurar",
+    "empty": {
+      "title": "No se Encontraron Complementos",
+      "description": "Instala complementos para extender la funcionalidad de OpenWA"
+    },
+    "config": {
+      "title": "Configurar {{name}}",
+      "restartNotice": "Los cambios requieren reiniciar el servidor para tener efecto",
+      "engineType": "Tipo de Motor",
+      "headless": "Modo Headless",
+      "headlessDesc": "Ejecuta el navegador sin interfaz visible (recomendado para producción)",
+      "sessionDataPath": "Ruta de Datos de Sesión",
+      "browserArgs": "Argumentos del Navegador",
+      "noOptions": "No hay opciones de configuración disponibles para este complemento",
+      "save": "Guardar Configuración"
+    },
+    "toasts": {
+      "errorTitle": "Error del Complemento",
+      "errorDefault": "No se pudo alternar el complemento",
+      "healthOk": "Verificación de Estado Exitosa",
+      "healthFail": "Verificación de Estado Fallida",
+      "healthError": "Error en la Verificación de Estado",
+      "savedTitle": "Configuración Guardada",
+      "savedDesc": "Se requiere reiniciar el servidor para aplicar los cambios.",
+      "saveFailed": "Error al Guardar"
+    }
+  }
+}

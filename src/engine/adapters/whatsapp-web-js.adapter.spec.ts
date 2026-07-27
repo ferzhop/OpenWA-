@@ -7,6 +7,7 @@ import {
   wwebjsAckToDeliveryStatus,
 } from './whatsapp-web-js.adapter';
 import { EngineNotReadyError } from '../../common/errors/engine-not-ready.error';
+import { MessageSendFailedError } from '../../common/errors/message-send-failed.error';
 import { EngineStatus } from '../interfaces/whatsapp-engine.interface';
 import { SsrfBlockedError } from '../../common/security/ssrf-guard';
 
@@ -152,6 +153,36 @@ describe('WhatsAppWebJsAdapter.resolveContactPhone (@lid -> phone, #263)', () =>
   it('is best-effort: a thrown engine error resolves to null, not a rejection', async () => {
     const adapter = readyAdapter(jest.fn().mockRejectedValue(new Error('Evaluation failed')));
     await expect(adapter.resolveContactPhone('123@lid')).resolves.toBeNull();
+  });
+});
+
+describe('WhatsAppWebJsAdapter send guards (whatsapp-web.js can resolve sendMessage to undefined)', () => {
+  // Client.sendMessage legitimately resolves `undefined` when the in-page evaluate finds no chat
+  // or the page navigates/reloads mid-send (seen in the wild as "Execution context was destroyed" /
+  // "detached Frame" right after) — regression test for a crash where the adapter blindly read
+  // `msg.id._serialized` off that undefined result instead of surfacing a clear, retryable error.
+  const readyAdapter = (sendMessage: jest.Mock): WhatsAppWebJsAdapter => {
+    const adapter = new WhatsAppWebJsAdapter({ sessionId: 's', sessionDataPath: './data/sessions', puppeteer: {} });
+    (adapter as unknown as { status: EngineStatus }).status = EngineStatus.READY;
+    (adapter as unknown as { client: unknown }).client = { sendMessage };
+    return adapter;
+  };
+
+  it('sendTextMessage throws MessageSendFailedError instead of crashing when sendMessage resolves undefined', async () => {
+    const adapter = readyAdapter(jest.fn().mockResolvedValue(undefined));
+    await expect(adapter.sendTextMessage('123@c.us', 'hi')).rejects.toBeInstanceOf(MessageSendFailedError);
+  });
+
+  it('sendTextMessage still returns the message id/timestamp on a normal send', async () => {
+    const adapter = readyAdapter(jest.fn().mockResolvedValue({ id: { _serialized: 'abc' }, timestamp: 123 }));
+    await expect(adapter.sendTextMessage('123@c.us', 'hi')).resolves.toEqual({ id: 'abc', timestamp: 123 });
+  });
+
+  it('sendImageMessage (sendMediaMessage) throws MessageSendFailedError when sendMessage resolves undefined', async () => {
+    const adapter = readyAdapter(jest.fn().mockResolvedValue(undefined));
+    await expect(
+      adapter.sendImageMessage('123@c.us', { mimetype: 'image/png', data: 'ZmFrZQ==', filename: 'x.png' }),
+    ).rejects.toBeInstanceOf(MessageSendFailedError);
   });
 });
 

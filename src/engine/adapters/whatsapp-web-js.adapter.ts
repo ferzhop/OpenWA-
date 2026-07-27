@@ -34,6 +34,7 @@ import {
 } from '../interfaces/whatsapp-engine.interface';
 import { createLogger } from '../../common/services/logger.service';
 import { EngineNotReadyError } from '../../common/errors/engine-not-ready.error';
+import { MessageSendFailedError } from '../../common/errors/message-send-failed.error';
 import { assertSafeFetchUrl } from '../../common/security/ssrf-guard';
 import {
   GroupChat,
@@ -464,6 +465,9 @@ export class WhatsAppWebJsAdapter extends EventEmitter implements IWhatsAppEngin
   async sendTextMessage(chatId: string, text: string): Promise<MessageResult> {
     this.ensureReady();
     const msg = await this.client!.sendMessage(chatId, text);
+    if (!msg) {
+      throw new MessageSendFailedError();
+    }
     return {
       id: msg.id._serialized,
       timestamp: msg.timestamp,
@@ -507,6 +511,9 @@ export class WhatsAppWebJsAdapter extends EventEmitter implements IWhatsAppEngin
     const msg = await this.client!.sendMessage(chatId, messageMedia, {
       caption: media.caption,
     });
+    if (!msg) {
+      throw new MessageSendFailedError();
+    }
 
     return {
       id: msg.id._serialized,
